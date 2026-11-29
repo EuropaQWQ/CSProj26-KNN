@@ -1,0 +1,7 @@
+name: cifar10-knn
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy=2.0
+  - matplotlib-base=3.10

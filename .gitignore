@@ -1,0 +1,5 @@
+.conda-env/
+.conda-cache/
+.mpl-cache/
+__pycache__/
+/data/cifar-10-binary.tar.gz
