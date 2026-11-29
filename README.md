@@ -1,6 +1,6 @@
 # CSProj26-KNN
 
-For this school project, I made a K-nearest neighbors (KNN) classifier in Python. It uses [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) for training and [CIFAR-10.1 v6](https://github.com/modestyachts/CIFAR-10.1) for testing. I tried eight values of `k` to see how they change the results.
+For this school project, I made a K-nearest neighbors (KNN) classifier in Python. It uses [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) for training and [CIFAR-10.1 v6](https://github.com/modestyachts/CIFAR-10.1) for testing. I tried eight values of `k` in both CIFAR-10(a holdout part that is not used in training) and CIFAR-10.1 to see how they change the results.
 
 ## How to run it
 
