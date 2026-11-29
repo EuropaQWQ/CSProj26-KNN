@@ -16,3 +16,5 @@ You can also run it from a terminal in the project folder. Skip the first comman
 conda env create --prefix ./.conda-env --file environment.yml
 conda run --prefix ./.conda-env --no-capture-output python evaluate.py
 ```
+
+Codex wrote most of the code because it was beyond what I could write on my own.
